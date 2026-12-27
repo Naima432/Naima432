@@ -1,9 +1,9 @@
-- 👋 Hi, I’m Naima
-- 👀 I’m interested in Web development 
-- 🌱 I’m currently a CS Student
-- 💞️ I’m looking to collaborate on projects 
-- 📫 How to reach me : hajjineimo@gmail.com
-- 😄 Pronouns: she/her
-
+- 👋 Hi, I’m Naima!
+- 🎓 Computer Science graduate
+- 💻 Full Stack Developer
+- 🌱 Always learning and building
+- 🤝 Open to collaboration
+- 📫 hajjineimo@gmail.com
+- 😄 Pronouns: She/Her
 
 
